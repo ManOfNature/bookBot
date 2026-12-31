@@ -34,4 +34,6 @@ def main():
         lowerCase_words = lowercase_characters(book_text)
         sorted_list = chars_dict_to_sorted_list(lowerCase_words)
         print_report(book_path, word_count, sorted_list)
+
+
 main()
